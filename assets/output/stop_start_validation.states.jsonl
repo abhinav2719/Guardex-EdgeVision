@@ -1,0 +1,3 @@
+{"frame_index": 3, "timestamp_s": 0.1, "previous": "UNKNOWN", "state": "RUNNING"}
+{"frame_index": 164, "timestamp_s": 5.466666666666667, "previous": "RUNNING", "state": "STOPPED"}
+{"frame_index": 273, "timestamp_s": 9.1, "previous": "STOPPED", "state": "RUNNING"}

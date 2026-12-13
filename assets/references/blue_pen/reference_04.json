@@ -1,0 +1,7 @@
+{
+    "category": "Blue Pen",
+    "instance_id": 4,
+    "image": "assets\\references\\blue_pen\\reference_04.png",
+    "mask": "assets\\references\\blue_pen\\reference_04_mask.png",
+    "source": "pens_normal.jpg"
+}

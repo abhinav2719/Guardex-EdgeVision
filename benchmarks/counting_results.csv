@@ -1,0 +1,9 @@
+scenario,true_count,predicted_count,absolute_error,accuracy_pct,false_positives,precision,recall,processing_fps,mean_ms,p95_ms,export_fps,id_switches,matched_boxes
+normal,8,8,0,100.0,0,1.0,1.0,213.23,4.69,5.988,42.73,0,1439
+empty_belt,0,0,0,,0,,,315.87,3.166,4.304,47.78,,0
+lighting,8,8,0,100.0,0,1.0,1.0,207.14,4.828,6.937,39.01,0,1439
+object_slip,5,5,0,100.0,0,1.0,1.0,231.19,4.325,6.263,41.14,0,988
+stop_start,6,6,0,100.0,0,1.0,1.0,213.78,4.678,6.426,40.8,0,1507
+touching,10,10,0,100.0,0,1.0,1.0,131.11,7.627,10.078,37.03,0,1913
+uneven_spacing,6,6,0,100.0,0,1.0,1.0,222.77,4.489,6.538,41.6,0,1197
+variable_speed,8,8,0,100.0,0,1.0,1.0,214.27,4.667,6.211,43.07,0,1447

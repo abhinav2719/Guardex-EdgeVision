@@ -1,0 +1,49 @@
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary files
+.temp/
+.pip-cache/
+*.tmp
+*.log
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Redundant validation videos
+assets/output/*_validation.mp4
+assets/output/*_profiled.mp4
+assets/output/task2/profile/
+
+# Test coverage
+.coverage
+htmlcov/

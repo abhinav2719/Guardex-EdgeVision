@@ -1,0 +1,7 @@
+{
+    "category": "Black Pen",
+    "instance_id": 2,
+    "image": "assets\\references\\black_pen\\reference_02.png",
+    "mask": "assets\\references\\black_pen\\reference_02_mask.png",
+    "source": "pens_normal.jpg"
+}

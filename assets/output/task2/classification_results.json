@@ -1,0 +1,301 @@
+{
+    "total_instances": 10,
+    "category_counts": {
+        "Blue Pen": 5,
+        "Black Pen": 5
+    },
+    "reference_instances": 2,
+    "non_reference_instances": 8,
+    "predictions": [
+        {
+            "instance_id": 1,
+            "is_reference": false,
+            "label": "Blue Pen",
+            "similarity": 0.9011809825897217,
+            "matched_reference_id": 4,
+            "similarity_margin": 0.48405957221984863,
+            "color_similarity": 0.8874927759170532,
+            "shape_similarity": 0.939246654510498,
+            "texture_similarity": 0.9208674313462387,
+            "all_matches": [
+                {
+                    "category": "Blue Pen",
+                    "reference_id": 4,
+                    "similarity": 0.9011809825897217,
+                    "color_similarity": 0.8874927759170532,
+                    "shape_similarity": 0.939246654510498,
+                    "texture_similarity": 0.9208674313462387
+                },
+                {
+                    "category": "Black Pen",
+                    "reference_id": 2,
+                    "similarity": 0.41712141036987305,
+                    "color_similarity": 0.26619473099708557,
+                    "shape_similarity": 0.8770247101783752,
+                    "texture_similarity": 0.5538015358428576
+                }
+            ]
+        },
+        {
+            "instance_id": 2,
+            "is_reference": true,
+            "label": "Black Pen",
+            "similarity": 1.0,
+            "matched_reference_id": 2,
+            "similarity_margin": 0.5911057591438293,
+            "color_similarity": 1.0,
+            "shape_similarity": 1.0,
+            "texture_similarity": 1.0,
+            "all_matches": [
+                {
+                    "category": "Black Pen",
+                    "reference_id": 2,
+                    "similarity": 1.0,
+                    "color_similarity": 1.0,
+                    "shape_similarity": 1.0,
+                    "texture_similarity": 1.0
+                },
+                {
+                    "category": "Blue Pen",
+                    "reference_id": 4,
+                    "similarity": 0.40889424085617065,
+                    "color_similarity": 0.2710798382759094,
+                    "shape_similarity": 0.8347089290618896,
+                    "texture_similarity": 0.5219656689892456
+                }
+            ]
+        },
+        {
+            "instance_id": 3,
+            "is_reference": false,
+            "label": "Black Pen",
+            "similarity": 0.8780050873756409,
+            "matched_reference_id": 2,
+            "similarity_margin": 0.46391865611076355,
+            "color_similarity": 0.873714804649353,
+            "shape_similarity": 0.9234158992767334,
+            "texture_similarity": 0.8172153658311702,
+            "all_matches": [
+                {
+                    "category": "Black Pen",
+                    "reference_id": 2,
+                    "similarity": 0.8780050873756409,
+                    "color_similarity": 0.873714804649353,
+                    "shape_similarity": 0.9234158992767334,
+                    "texture_similarity": 0.8172153658311702
+                },
+                {
+                    "category": "Blue Pen",
+                    "reference_id": 4,
+                    "similarity": 0.4140864312648773,
+                    "color_similarity": 0.27328550815582275,
+                    "shape_similarity": 0.8524497747421265,
+                    "texture_similarity": 0.522966018857184
+                }
+            ]
+        },
+        {
+            "instance_id": 4,
+            "is_reference": true,
+            "label": "Blue Pen",
+            "similarity": 1.0,
+            "matched_reference_id": 4,
+            "similarity_margin": 0.5911057591438293,
+            "color_similarity": 1.0,
+            "shape_similarity": 1.0,
+            "texture_similarity": 1.0,
+            "all_matches": [
+                {
+                    "category": "Blue Pen",
+                    "reference_id": 4,
+                    "similarity": 1.0,
+                    "color_similarity": 1.0,
+                    "shape_similarity": 1.0,
+                    "texture_similarity": 1.0
+                },
+                {
+                    "category": "Black Pen",
+                    "reference_id": 2,
+                    "similarity": 0.40889424085617065,
+                    "color_similarity": 0.2710798382759094,
+                    "shape_similarity": 0.8347089290618896,
+                    "texture_similarity": 0.5219656689892456
+                }
+            ]
+        },
+        {
+            "instance_id": 5,
+            "is_reference": false,
+            "label": "Black Pen",
+            "similarity": 0.8888938426971436,
+            "matched_reference_id": 2,
+            "similarity_margin": 0.4668327867984772,
+            "color_similarity": 0.9068124294281006,
+            "shape_similarity": 0.940721333026886,
+            "texture_similarity": 0.6598093739324703,
+            "all_matches": [
+                {
+                    "category": "Black Pen",
+                    "reference_id": 2,
+                    "similarity": 0.8888938426971436,
+                    "color_similarity": 0.9068124294281006,
+                    "shape_similarity": 0.940721333026886,
+                    "texture_similarity": 0.6598093739324703
+                },
+                {
+                    "category": "Blue Pen",
+                    "reference_id": 4,
+                    "similarity": 0.4220610558986664,
+                    "color_similarity": 0.28279152512550354,
+                    "shape_similarity": 0.8874223232269287,
+                    "texture_similarity": 0.4662254826953788
+                }
+            ]
+        },
+        {
+            "instance_id": 6,
+            "is_reference": false,
+            "label": "Blue Pen",
+            "similarity": 0.7918493747711182,
+            "matched_reference_id": 4,
+            "similarity_margin": 0.31388425827026367,
+            "color_similarity": 0.7701686024665833,
+            "shape_similarity": 0.8897839188575745,
+            "texture_similarity": 0.7477463669803796,
+            "all_matches": [
+                {
+                    "category": "Blue Pen",
+                    "reference_id": 4,
+                    "similarity": 0.7918493747711182,
+                    "color_similarity": 0.7701686024665833,
+                    "shape_similarity": 0.8897839188575745,
+                    "texture_similarity": 0.7477463669803796
+                },
+                {
+                    "category": "Black Pen",
+                    "reference_id": 2,
+                    "similarity": 0.4779651165008545,
+                    "color_similarity": 0.34222447872161865,
+                    "shape_similarity": 0.8583232164382935,
+                    "texture_similarity": 0.6674335683341229
+                }
+            ]
+        },
+        {
+            "instance_id": 7,
+            "is_reference": false,
+            "label": "Black Pen",
+            "similarity": 0.8478702306747437,
+            "matched_reference_id": 2,
+            "similarity_margin": 0.4509182274341583,
+            "color_similarity": 0.8266003131866455,
+            "shape_similarity": 0.9371311068534851,
+            "texture_similarity": 0.8182382624521326,
+            "all_matches": [
+                {
+                    "category": "Black Pen",
+                    "reference_id": 2,
+                    "similarity": 0.8478702306747437,
+                    "color_similarity": 0.8266003131866455,
+                    "shape_similarity": 0.9371311068534851,
+                    "texture_similarity": 0.8182382624521326
+                },
+                {
+                    "category": "Blue Pen",
+                    "reference_id": 4,
+                    "similarity": 0.3969520032405853,
+                    "color_similarity": 0.2499101161956787,
+                    "shape_similarity": 0.883597731590271,
+                    "texture_similarity": 0.45295392518468397
+                }
+            ]
+        },
+        {
+            "instance_id": 8,
+            "is_reference": false,
+            "label": "Blue Pen",
+            "similarity": 0.8413813710212708,
+            "matched_reference_id": 4,
+            "similarity_margin": 0.40129217505455017,
+            "color_similarity": 0.8085047006607056,
+            "shape_similarity": 0.9689610600471497,
+            "texture_similarity": 0.8163587232984432,
+            "all_matches": [
+                {
+                    "category": "Blue Pen",
+                    "reference_id": 4,
+                    "similarity": 0.8413813710212708,
+                    "color_similarity": 0.8085047006607056,
+                    "shape_similarity": 0.9689610600471497,
+                    "texture_similarity": 0.8163587232984432
+                },
+                {
+                    "category": "Black Pen",
+                    "reference_id": 2,
+                    "similarity": 0.4400891959667206,
+                    "color_similarity": 0.2962152063846588,
+                    "shape_similarity": 0.8503401279449463,
+                    "texture_similarity": 0.6267053154966477
+                }
+            ]
+        },
+        {
+            "instance_id": 9,
+            "is_reference": false,
+            "label": "Blue Pen",
+            "similarity": 0.8556893467903137,
+            "matched_reference_id": 4,
+            "similarity_margin": 0.4504224956035614,
+            "color_similarity": 0.8409168720245361,
+            "shape_similarity": 0.919482409954071,
+            "texture_similarity": 0.8315102880020803,
+            "all_matches": [
+                {
+                    "category": "Blue Pen",
+                    "reference_id": 4,
+                    "similarity": 0.8556893467903137,
+                    "color_similarity": 0.8409168720245361,
+                    "shape_similarity": 0.919482409954071,
+                    "texture_similarity": 0.8315102880020803
+                },
+                {
+                    "category": "Black Pen",
+                    "reference_id": 2,
+                    "similarity": 0.4052668511867523,
+                    "color_similarity": 0.27234193682670593,
+                    "shape_similarity": 0.7725620269775391,
+                    "texture_similarity": 0.6011510863950588
+                }
+            ]
+        },
+        {
+            "instance_id": 10,
+            "is_reference": false,
+            "label": "Black Pen",
+            "similarity": 0.8074488639831543,
+            "matched_reference_id": 2,
+            "similarity_margin": 0.43294578790664673,
+            "color_similarity": 0.7838209867477417,
+            "shape_similarity": 0.9239961504936218,
+            "texture_similarity": 0.7397489023772357,
+            "all_matches": [
+                {
+                    "category": "Black Pen",
+                    "reference_id": 2,
+                    "similarity": 0.8074488639831543,
+                    "color_similarity": 0.7838209867477417,
+                    "shape_similarity": 0.9239961504936218,
+                    "texture_similarity": 0.7397489023772357
+                },
+                {
+                    "category": "Blue Pen",
+                    "reference_id": 4,
+                    "similarity": 0.37450307607650757,
+                    "color_similarity": 0.24185356497764587,
+                    "shape_similarity": 0.8136072158813477,
+                    "texture_similarity": 0.42484157844377457
+                }
+            ]
+        }
+    ]
+}

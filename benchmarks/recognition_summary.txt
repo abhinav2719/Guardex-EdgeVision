@@ -1,0 +1,34 @@
+
+GUARDEX EDGEVISION - TASK 2 BENCHMARK
+====================================
+Platform: Windows-11-10.0.26300-SP0
+Processor: Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+OpenCV: 5.1.0
+Measured runs: 20
+Warm-up runs: 3
+
+RECOGNITION RESULTS
+-------------------
+Detected objects: 10
+Correct instance labels: 10/10
+Classification accuracy: 100.00%
+Non-reference accuracy: 100.00%
+
+PERFORMANCE
+-----------
+Average latency: 215.57 ms
+Median latency: 172.62 ms
+Minimum latency: 158.54 ms
+Maximum latency: 392.11 ms
+Standard deviation: 72.10 ms
+Reference loading: 66.74 ms
+
+LIMITATIONS
+-----------
+Measured on the development computer.
+No physical edge-device benchmark performed.
+Repeated runs use the same photograph.
+Instance IDs must match the verified detection image.
+References originate from the evaluation photograph.
+Latency includes image loading and recognition,
+but excludes visualization and output writing.

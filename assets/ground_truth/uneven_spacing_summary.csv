@@ -1,0 +1,2 @@
+scenario,frames,total_count,belt_min_mps,belt_mean_mps,belt_max_mps,object_min_mps,object_mean_mps,object_max_mps
+uneven_spacing,450,6,0.55,0.55,0.55,0.55,0.55,0.55
